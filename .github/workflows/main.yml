@@ -40,9 +40,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Qmsg酱 通知步骤
+        run: |
+          curl -sS -X POST "https://qmsg.zendee.cn/v3/send/f8ffa551e7b90f198cac85a42d1e526d552438c2" \
+            --data-urlencode "msg=CI 构建通知 ${{ github.repository }}" \
+            --data-urlencode "msg=分支 ${{ github.ref_name }}，提交 ${{ github.sha }}，详情 ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
       - name: Server酱 通知步骤
-        if: always()
         run: |
           curl -sS -X POST "https://sctapi.ftqq.com/${{ secrets.SERVERCHAN_SENDKEY }}.send" \
-            -d "title=CI 失败 ${{ github.repository }}" \
+            -d "title=CI 构建通知 ${{ github.repository }}" \
             -d "desp=分支 ${{ github.ref_name }}，提交 ${{ github.sha }}，详情 ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
