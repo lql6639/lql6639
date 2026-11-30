@@ -13,8 +13,8 @@ If you decide to go, why stay?
 **About Me:**
 
 [![Markdown](https://img.shields.io/badge/Markdown-0D0D0D?logo=Dailymotion&logoColor=fff)](https://markdown.com.cn)
-[![Cloud Music](https://img.shields.io/badge/Cloud%20Music-6666CC?logo=AppleMusic&logoColor=fff)](https://lql6639.github.io/vue-cloud-music/dist/index.html)
-[![GitHub Stars](https://img.shields.io/github/stars/lql6639?color=2da44e&label=GitHub%20Stars&logo=Github)](https://img.shields.io/github/stars/lql6639?color=2da44e&label=GitHub%20Stars&logo=Github)
+[![Cloud Music](https://img.shields.io/badge/Cloud%20Music-6666CC?logo=AppleMusic&logoColor=fff)](https://music.lovlin.cn)
+[![GitHub Stars](https://img.shields.io/github/stars/lql6639)](https://img.shields.io/github/stars/lql6639)
 [![visitors](https://visitor-badge.laobi.icu/badge?page_id=lql6639.lql6639)](https://visitor-badge.laobi.icu/badge?page_id=lql6639.lql6639)
 
 **Languages:**
